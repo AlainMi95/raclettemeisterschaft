@@ -335,6 +335,53 @@ const en: Dictionary = {
       },
     ],
   },
+  sponsors: {
+    list: [
+      {
+        name: 'Wildberg Käse AG',
+        logo: { src: '/images/sponsors/wildberg-kaese.jpg', alt: 'Wildberg Käserei logo' },
+        tagline: 'Wildberg Cheese – where milk makes a career!',
+        paragraphs: [
+          'Cheese has been made in Wildberg for over 100 years – with regional milk, lots of heart and a healthy dose of experimental spirit.',
+          'From classic Emmental, Tilsit and mozzarella to spicy raclette, refined cheese specialities and the legendary Cheebab: the kebab with no meat at all, but plenty of cheese power!',
+          'This is where traditional craftsmanship meets innovative cheese ideas. Or to put it another way: the cows deliver, the cheesemakers work their magic and we get to enjoy it. A pretty cheesy recipe for success!',
+          'And if you think cheese is boring, we only have one question: have you ever actually been to Wildberg?',
+        ],
+        quote:
+          '…und falls ihr euch wänd afixä, gönd eifach id Migrolino und holäd eu s legendäre Käsewölkli vo Wildberg – macht high, aber nume uf Chäs 😉',
+        links: [
+          { label: 'wildbergkaese.ch', url: 'https://www.wildbergkaese.ch' },
+          { label: 'Instagram', url: 'https://www.instagram.com/wildbergkaese' },
+        ],
+      },
+      {
+        name: 'Provins',
+        logo: { src: '/images/sponsors/provins.png', alt: 'Provins logo' },
+        paragraphs: [
+          'In the winter of 1987, the Alpine World Ski Championships took place in the Valais resort of Crans-Montana, with Provins as official supplier. 40 years later, we’re back on board.',
+          'Back then, a special bottle was designed just for the occasion. In 2027 we’re picking up that story again and presenting our Fendant Pierrafeu in a new, specially created design.',
+          'A limited-edition collector’s label and box celebrating the return of this major international sporting event to Valais.',
+        ],
+        image: {
+          src: '/images/sponsors/provins-fendant-pierrafeu.png',
+          alt: 'Bottle of Fendant Pierrafeu by Provins',
+        },
+        links: [{ label: 'provins.ch', url: 'https://www.provins.ch' }],
+      },
+      {
+        name: 'Öufi Bier',
+        logo: { src: '/images/sponsors/oeufi-bier.png', alt: 'Öufi Bier logo' },
+        paragraphs: [
+          'Öufi Brewery Solothurn. We don’t talk cheese – we brew beer. Since 11.11.2000 we’ve been brewing beer with character in Solothurn. Today, in the second generation, more than 40 beer specialities are made at the foot of the Jura. With heart, craftsmanship and without much fuss. We think melted cheese is a pretty good thing. With a dry throat, though, it’s only half as nice. That’s why we take care of the liquid part.',
+        ],
+        image: {
+          src: '/images/sponsors/oeufi-bier-fondue.jpg',
+          alt: 'Öufi Bier fondue on a set table',
+        },
+        links: [{ label: 'Our brewpub', url: 'https://www.oeufi-bier.ch/beiz' }],
+      },
+    ],
+  },
   pages: {
     news: {
       title: 'News',

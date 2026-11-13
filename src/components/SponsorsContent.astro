@@ -1,0 +1,132 @@
+---
+import { useTranslations, type Lang } from '../i18n';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const dict = useTranslations(lang);
+const { list } = dict.sponsors;
+---
+
+<p class="lead">{dict.pages.sponsors.intro}</p>
+
+{
+  list.map((sponsor) => (
+    <article class="sponsor">
+      <!-- Light card so dark and white-outlined logos read on every flyer color -->
+      <div class="logo">
+        <img src={sponsor.logo.src} alt={sponsor.logo.alt} loading="lazy" />
+      </div>
+
+      <div class="body">
+        <h2>{sponsor.name}</h2>
+        {sponsor.tagline && <p class="tagline">{sponsor.tagline}</p>}
+
+        <div class="prose">
+          {sponsor.paragraphs.map((text) => (
+            <p>{text}</p>
+          ))}
+        </div>
+
+        {sponsor.quote && <blockquote>«{sponsor.quote}»</blockquote>}
+
+        <ul class="links">
+          {sponsor.links.map((link) => (
+            <li>
+              <a href={link.url} target="_blank" rel="noopener">
+                {link.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+
+        {sponsor.image && (
+          <img class="image" src={sponsor.image.src} alt={sponsor.image.alt} loading="lazy" />
+        )}
+      </div>
+    </article>
+  ))
+}
+
+<style>
+  .sponsor {
+    display: grid;
+    gap: 1.5rem;
+    margin-top: clamp(3rem, 7vw, 5rem);
+    padding-top: clamp(2rem, 5vw, 3rem);
+    border-top: 2px solid var(--color-text);
+  }
+
+  .logo {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    max-width: 18rem;
+    aspect-ratio: 3 / 2;
+    padding: 1.25rem;
+    border-radius: 0.75rem;
+    background: var(--color-light);
+  }
+
+  .logo img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+  }
+
+  h2 {
+    margin-bottom: 0.75rem;
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+  }
+
+  .tagline {
+    margin-bottom: 1rem;
+    font-size: var(--text-lead);
+    font-weight: 700;
+  }
+
+  .prose p + p {
+    margin-top: 1em;
+  }
+
+  blockquote {
+    max-width: 62ch;
+    margin: 1.5rem 0 0;
+    padding-left: 1rem;
+    border-left: 4px solid var(--color-text);
+    font-style: italic;
+  }
+
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    margin: 1.5rem 0 0;
+    padding: 0;
+    list-style: none;
+    font-weight: 700;
+  }
+
+  .links a {
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.2em;
+  }
+
+  .image {
+    display: block;
+    max-width: min(100%, 22rem);
+    max-height: 28rem;
+    margin-top: 2rem;
+    border-radius: 0.75rem;
+  }
+
+  @media (min-width: 48rem) {
+    .sponsor {
+      grid-template-columns: 16rem 1fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+  }
+</style>

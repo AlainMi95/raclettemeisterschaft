@@ -34,6 +34,19 @@ type RegistrationStep = {
   rulesLink?: string;
 };
 
+/** One sponsor on the sponsors page; images live in public/images/sponsors. */
+type Sponsor = {
+  name: string;
+  logo: { src: string; alt: string };
+  tagline?: string;
+  paragraphs: string[];
+  /** A quote shown after the text, kept in the sponsor's own words. */
+  quote?: string;
+  /** Optional extra picture, e.g. a product photo. */
+  image?: { src: string; alt: string };
+  links: { label: string; url: string }[];
+};
+
 const de = {
   site: {
     name: 'Raclette Meisterschaft',
@@ -373,6 +386,53 @@ const de = {
           'Kein Problem, schreibt uns eine E-Mail. Wir beantworten alles rund um Käse, Kartoffeln und heisse Pfännli. Nur beim Rekord von Jakob können wir euch nicht helfen, den müsst ihr schon selbst knacken.',
       },
     ],
+  },
+  sponsors: {
+    list: [
+      {
+        name: 'Wildberg Käse AG',
+        logo: { src: '/images/sponsors/wildberg-kaese.jpg', alt: 'Logo Wildberg Käserei' },
+        tagline: 'Wildberg Käse – wo die Milch Karriere macht!',
+        paragraphs: [
+          'Seit über 100 Jahren wird in Wildberg gekäst – mit regionaler Milch, viel Herzblut und einer ordentlichen Portion Experimentierfreude.',
+          'Vom klassischen Emmentaler über Tilsiter und Mozzarella bis hin zu würzigem Raclette, raffinierten Käsespezialitäten und dem legendären Cheebab: dem Kebab ganz ohne Fleisch, dafür mit ordentlich Käse-Power!',
+          'Hier trifft traditionelles Handwerk auf innovative Käseideen. Oder anders gesagt: Die Kühe liefern, die Käser zaubern und wir lassen es uns schmecken. Ein ziemlich käsiges Erfolgsrezept!',
+          'Und falls du denkst, Käse sei langweilig, haben wir nur eine Frage: Warst du überhaupt schon mal in Wildberg?',
+        ],
+        quote:
+          '…und falls ihr euch wänd afixä, gönd eifach id Migrolino und holäd eu s legendäre Käsewölkli vo Wildberg – macht high, aber nume uf Chäs 😉',
+        links: [
+          { label: 'wildbergkaese.ch', url: 'https://www.wildbergkaese.ch' },
+          { label: 'Instagram', url: 'https://www.instagram.com/wildbergkaese' },
+        ],
+      },
+      {
+        name: 'Provins',
+        logo: { src: '/images/sponsors/provins.png', alt: 'Logo Provins' },
+        paragraphs: [
+          'Im Winter 1987 fanden in der Walliser Destination Crans-Montana die Alpinen Skiweltmeisterschaften statt, bei denen Provins offizieller Lieferant war. 40 Jahre später sind wir wieder mit dabei.',
+          'Bereits damals wurde eigens für diesen Anlass eine besondere Flasche gestaltet. 2027 greifen wir diese Geschichte wieder auf und präsentieren unseren Fendant Pierrafeu in einem neuen, speziell gestalteten Design.',
+          'Ein Collector-Etikett und -Karton in limitierter Auflage, die die Rückkehr dieses internationalen Sportgrossereignisses ins Wallis feiern.',
+        ],
+        image: {
+          src: '/images/sponsors/provins-fendant-pierrafeu.png',
+          alt: 'Flasche Fendant Pierrafeu von Provins',
+        },
+        links: [{ label: 'provins.ch', url: 'https://www.provins.ch' }],
+      },
+      {
+        name: 'Öufi Bier',
+        logo: { src: '/images/sponsors/oeufi-bier.png', alt: 'Logo Öufi Bier' },
+        paragraphs: [
+          'Öufi Brauerei Solothurn. Wir verzapfen keinen Käse. Seit dem 11.11.2000 brauen wir in Solothurn Bier mit Charakter. Heute, in zweiter Generation, entstehen am Jurasüdfuss über 40 Bierspezialitäten. Mit Herzblut, Handwerk und ohne viel Aufhebens. Wir finden, geschmolzener Käse ist eine ziemlich gute Sache. Mit trockenem Hals allerdings nur halb so schön. Darum kümmern wir uns um den flüssigen Teil.',
+        ],
+        image: {
+          src: '/images/sponsors/oeufi-bier-fondue.jpg',
+          alt: 'Öufi Bier Fondue auf einem gedeckten Tisch',
+        },
+        links: [{ label: 'Unsere Braustube', url: 'https://www.oeufi-bier.ch/beiz' }],
+      },
+    ] as Sponsor[],
   },
   pages: {
     news: {

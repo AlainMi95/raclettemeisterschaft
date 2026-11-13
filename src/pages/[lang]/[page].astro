@@ -9,6 +9,7 @@ import NewsContent from '../../components/NewsContent.astro';
 import PastEventsContent from '../../components/PastEventsContent.astro';
 import RegistrationContent from '../../components/RegistrationContent.astro';
 import RulesContent from '../../components/RulesContent.astro';
+import SponsorsContent from '../../components/SponsorsContent.astro';
 import { langs, pageRoutes, routes, useTranslations, type PageRouteKey } from '../../i18n';
 
 export function getStaticPaths() {
@@ -26,6 +27,7 @@ const contentByRoute: Partial<Record<PageRouteKey, typeof AboutContent>> = {
   registration: RegistrationContent,
   rules: RulesContent,
   pastEvents: PastEventsContent,
+  sponsors: SponsorsContent,
   about: AboutContent,
   faq: FaqContent,
 };
