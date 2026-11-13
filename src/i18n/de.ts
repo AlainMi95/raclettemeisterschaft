@@ -22,8 +22,8 @@ type PastEvent = {
   year: string;
   title: string;
   facts: { label: string; value: string }[];
-  /** Paragraphs of the report; an array of strings is shown as a bullet list. */
-  body: (string | string[])[];
+  /** Paragraphs of the report; an array of strings is shown as a bullet list, `photos` as one or more photos side by side (public/images/past-events). */
+  body: (string | string[] | { photos: { src: string; alt: string; caption?: string }[] })[];
 };
 
 /** One step of "So funktioniert's" on the registration page. */
@@ -288,9 +288,25 @@ const de = {
           'Wie in diesen Statuten festgelegt, fand die Mittelländer Raclette-Meisterschaft 2026 am ersten Sonntag im neuen Jahr statt, also am 4. Januar 2026. Heimvorteil konnte dieses Mal das Team aus Zürich geniessen, da als Austragungsort die vier Wände des inoffiziell gewählten, aber offiziell so geborenen Präsis gewählt wurden.',
           'Folgende zwei Teams traten gegeneinander an:',
           ['Sporting Raclette Soletta (SRS)', 'Raclette Club Zürich (RCZ)'],
+          {
+            photos: [
+              { src: '/images/past-events/2026-team-srs.jpg', alt: 'Team Sporting Raclette Soletta in grauen Trikots und roten Stirnbändern mit Käseboxen', caption: 'Sporting Raclette Soletta (SRS)' },
+              { src: '/images/past-events/2026-team-rcz.jpg', alt: 'Team Raclette Club Zürich in weissen Poloshirts, Schutzbrillen und Handschuhen mit Käseboxen', caption: 'Raclette Club Zürich (RCZ)' },
+            ],
+          },
           'Als Wettkampfmaterial diente ein individuell zusammengestelltes 1-kg-Käsebouquet, bereitgestellt von der «Chäsi Langendorf». An dieser Stelle möchten wir uns noch einmal herzlich für das Sponsoring und die professionelle Zusammenarbeit bedanken.',
           'Die Athlet:innen trafen pünktlich um 16 Uhr am Austragungsort ein. Es lag Wettkampfstimmung in der Luft. Letzte taktische Vorbereitungen und ein kurzer Fototermin für die Medien wurden vollzogen.',
+          {
+            photos: [
+              { src: '/images/past-events/2026-gruppenfoto.jpg', alt: 'Beide Teams zusammen mit ihren Käseboxen vor dem Meisterschaftsplakat' },
+            ],
+          },
           'Nach dem standesgemässen Käsewiegen wurde um Punkt 17:30 Uhr das Öfeli eingesteckt und somit der Startschuss für die Meisterschaft gegeben. Rasch waren die ersten Scheiben geschmolzen, und sämtliche Teilnehmer:innen waren noch bester Laune und warteten gluschtig auf das nächste Pfännli.',
+          {
+            photos: [
+              { src: '/images/past-events/2026-wettkampf.jpg', alt: 'Beide Teams am langen Raclette-Tisch während des Wettkampfs' },
+            ],
+          },
           'Ab Scheibe 15 wurde es dann ernst. Erste Hosenknöpfe wurden geöffnet, Schweissperlen bildeten sich auf den Stirnen, und des Öfteren blieb ein Pfännli ein wenig zu lange im Öfeli. Nur der amtierende Meister blieb ruhig und führte die Tabelle schweissfrei mit viel Routine an.',
           'Ab Scheibe 20 war es definitiv so weit, jetzt ging es ans Eingemachte. Welche Taktik geht auf? Hat sich das Training ausbezahlt oder kommt doch eine unentdeckte Laktoseintoleranz zum Vorschein? Erste Athlet:innen schieden mit bleichen Gesichtern und schwerem Atmen aus und mussten sich rasch in die Horizontale begeben, um einer möglichen Disqualifikation in Form von Erbrechen entgegenzuwirken.',
           'Auch in der Kommentarspalte des Twitch-Streams wurde der Ton rauer. Ein gewisser anonymer Zuschauer verfehlte kurzzeitig den Ton und wurde gegenüber anderen Zuschauenden ausfällig. Sofort wurde von der Moderation eingegriffen, was die Wogen zum Glück wieder glätten konnte.',
@@ -318,9 +334,19 @@ const de = {
           'Als Datum wählte man den ersten Sonntag im neuen Jahr, den 5. Januar 2025.',
           'Die ambitionierte Schmelzerin aus Zürich reiste mit einer bunten Entourage aus hungrigen Mäulern an und wurde vom eigens gekürten Lokalmatador aus dem Mittelland und seinen WG-Gspändlis freundlich, aber distanziert empfangen.',
           'Bei der Wahl des Wettkampfmaterials wurde nicht gespart, und eine abwechslungsreiche und erfrischende Auswahl an verschiedenen Käsesorten aus der «Chäsi Langendorf» lag bereit.',
+          {
+            photos: [
+              { src: '/images/past-events/2025-kaeseauswahl.jpg', alt: 'Käseplatten mit beschrifteten Fähnchen und Weisswein auf dem Salontisch' },
+            ],
+          },
           'Es konnte losgehen. Das Öfeli wurde ans Stromnetz angeschlossen und die Silberzwiebeli und Essiggürkli auf dem Teller bereitgelegt. Gemessen wurde die Anzahl einverleibter Käsescheiben, eingetragen in eine raffinierte Umfrage in einer WhatsApp-Gruppe. So konnte auch ein Athlet, der krankheitsbedingt mit Abwesenheit glänzte, die Schmelzzwischenstände live mitverfolgen.',
           'Rasch lösten sich die ambitionierte Schmelzerin aus der Limmatstadt und der Racletteliebhaber aus dem Mittelland von der Gruppe ab und bewegten sich in Richtung zweistellige Anzahl Scheiben. Kaum einer konnte ahnen, was diese beiden Talente für Höchstleistungen erbringen würden, und es geschah, was niemand für möglich hielt: Der Käse ging aus!',
           'Die Notkäseration aus dem Gefrierfach wurde freigegeben und konnte die Situation schlussendlich entschärfen. Der Käsescheibencounter stieg kontinuierlich an, bis am Ende nur noch die beiden Spitzenathlet:innen am Schmelzen waren. Die 20. Scheibe lag schon bereit für ins Öfeli, als die ambitionierte Schmelzerin das Handtuch werfen und sich Richtung Sofa zur horizontalen Käsenachverarbeitung bewegen musste. Der Mittelländer Raclettemeister stand somit fest. Mit sage und schreibe 24 Scheiben – mit einem Gesamtgewicht von 892 g Käse – holte sich der Racletteliebhaber den Titel. Herzliche Gratulation!',
+          {
+            photos: [
+              { src: '/images/past-events/2025-sofa.jpg', alt: 'Die ambitionierte Schmelzerin liegt nach dem Wettkampf erschöpft auf dem Sofa' },
+            ],
+          },
           'Nach Ablegen der Raclette-Pfännli wurden die Rivalitäten keineswegs abgekühlter. Es wurden von der Verliererseite rasch Zweifel laut, ob der Wettkampf fair gewesen sei. Schliesslich habe die Scheibendicke variiert und das Endresultat basiere auf einer Milchbüchli-Rechnung. Es war allen klar: Das war nicht die letzte Meisterschaft, und in einem Jahr muss die Revanche her.',
           'Trotz allem war es ein ausgesprochen gelungener Anlass, mit tollen Einzelleistungen. Was an diesem Abend jedoch wirklich geboren wurde, war weit mehr als nur ein Raclette-Essen: Es war die Geburtsstunde der Mittelländer Raclette-Meisterschaft.',
         ],

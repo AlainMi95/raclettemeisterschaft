@@ -236,9 +236,25 @@ const en: Dictionary = {
           'As laid down in these statutes, the 2026 Mittelländer Raclette-Meisterschaft took place on the first Sunday of the new year, 4 January 2026. This time the team from Zurich enjoyed home advantage, as the venue chosen was the home of the unofficially elected but officially born president.',
           'The following two teams competed against each other:',
           ['Sporting Raclette Soletta (SRS)', 'Raclette Club Zürich (RCZ)'],
+          {
+            photos: [
+              { src: '/images/past-events/2026-team-srs.jpg', alt: 'Team Sporting Raclette Soletta in grey jerseys and red headbands holding cheese boxes', caption: 'Sporting Raclette Soletta (SRS)' },
+              { src: '/images/past-events/2026-team-rcz.jpg', alt: 'Team Raclette Club Zürich in white polo shirts, safety glasses and gloves holding cheese boxes', caption: 'Raclette Club Zürich (RCZ)' },
+            ],
+          },
           'The competition material was an individually assembled 1 kg cheese bouquet provided by «Chäsi Langendorf». We would like to take this opportunity to thank them once again for their sponsorship and professional collaboration.',
           'The athletes arrived at the venue punctually at 4 pm. Competitive spirit was in the air. Final tactical preparations were made, and there was a short photo session for the media.',
+          {
+            photos: [
+              { src: '/images/past-events/2026-gruppenfoto.jpg', alt: 'Both teams together with their cheese boxes in front of the championship poster' },
+            ],
+          },
           'After the customary cheese weigh-in, the little oven was plugged in at 5:30 pm sharp, marking the start of the championship. The first slices melted quickly, and all participants were still in the best of spirits, eagerly awaiting the next Pfännli.',
+          {
+            photos: [
+              { src: '/images/past-events/2026-wettkampf.jpg', alt: 'Both teams at the long raclette table during the competition' },
+            ],
+          },
           'From slice 15 onwards, things got serious. The first trouser buttons were undone, beads of sweat formed on foreheads, and more than once a Pfännli stayed in the oven a little too long. Only the reigning champion stayed calm, leading the table without breaking a sweat and with plenty of routine.',
           'By slice 20 it was definitely time to get down to business. Which tactic would pay off? Had the training been worth it, or would an undiscovered lactose intolerance come to light? The first athletes dropped out with pale faces and heavy breathing and had to lie down quickly to avoid a possible disqualification in the form of vomiting.',
           'Things also got rougher in the Twitch stream’s comment section. A certain anonymous viewer briefly struck the wrong tone and became abusive towards other viewers. The moderators stepped in immediately, which fortunately calmed things down again.',
@@ -266,9 +282,19 @@ const en: Dictionary = {
           'The date chosen was the first Sunday of the new year, 5 January 2025.',
           'The ambitious melter from Zurich arrived with a colourful entourage of hungry mouths and was received in a friendly but reserved manner by the specially crowned local hero from the Mittelland and his flatmates.',
           'No expense was spared on the competition material, and a varied and refreshing selection of different cheeses from «Chäsi Langendorf» was ready and waiting.',
+          {
+            photos: [
+              { src: '/images/past-events/2025-kaeseauswahl.jpg', alt: 'Cheese platters with labelled flags and white wine on the coffee table' },
+            ],
+          },
           'Let the games begin. The little oven was plugged in, and the silverskin onions and gherkins were laid out on the plates. The number of slices consumed was counted and entered into an ingenious poll in a WhatsApp group. This way, even an athlete conspicuous by his absence due to illness could follow the melting scores live.',
           'The ambitious melter from the Limmat city and the raclette lover from the Mittelland quickly broke away from the pack and headed towards double-digit slice counts. Hardly anyone could have guessed what top performances these two talents would deliver – and then what nobody thought possible happened: the cheese ran out!',
           'The emergency cheese ration from the freezer was released and eventually defused the situation. The slice counter rose steadily until, in the end, only the two top athletes were still melting. The 20th slice was already waiting to go into the oven when the ambitious melter had to throw in the towel and head for the sofa for some horizontal cheese processing. The Mittelland raclette champion had been decided. With an incredible 24 slices – a total of 892 g of cheese – the raclette lover took the title. Congratulations!',
+          {
+            photos: [
+              { src: '/images/past-events/2025-sofa.jpg', alt: 'The ambitious melter lying exhausted on the sofa after the competition' },
+            ],
+          },
           'Once the raclette pans had been put down, the rivalry had by no means cooled off. Doubts were soon voiced from the losing side as to whether the competition had been fair. After all, the slice thickness had varied and the final result was based on a back-of-the-envelope calculation. It was clear to everyone: this was not the last championship, and in a year’s time there would have to be a rematch.',
           'Despite everything, it was an extremely successful event with great individual performances. But what was really born that evening was much more than just a raclette dinner: it was the birth of the Mittelländer Raclette-Meisterschaft.',
         ],
