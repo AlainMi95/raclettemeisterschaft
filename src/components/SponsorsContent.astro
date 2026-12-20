@@ -32,15 +32,17 @@ const { list } = dict.sponsors;
 
         {sponsor.quote && <blockquote>«{sponsor.quote}»</blockquote>}
 
-        <ul class="links">
-          {sponsor.links.map((link) => (
-            <li>
-              <a href={link.url} target="_blank" rel="noopener">
-                {link.label}
-              </a>
-            </li>
-          ))}
-        </ul>
+        {sponsor.links.length > 0 && (
+          <ul class="links">
+            {sponsor.links.map((link) => (
+              <li>
+                <a href={link.url} target="_blank" rel="noopener">
+                  {link.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        )}
 
         {sponsor.image && (
           <img class="image" src={sponsor.image.src} alt={sponsor.image.alt} loading="lazy" />

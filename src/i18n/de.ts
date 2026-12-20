@@ -458,6 +458,45 @@ const de = {
         },
         links: [{ label: 'Unsere Braustube', url: 'https://www.oeufi-bier.ch/beiz' }],
       },
+      {
+        name: 'Katzenrütihof',
+        logo: { src: '/images/sponsors/katzenruetihof.jpg', alt: 'Logo Katzenrütihof' },
+        paragraphs: [
+          'Ein herzliches Dankeschön an die Familie Flükiger vom Katzenrütihof!',
+          'Für einen unserer Podestplätze hat Barbara uns einen wunderbaren Geschenkkorb mit leckeren Produkten vom Hofladen zusammengestellt.',
+          "Der Katzenrütihof hat einiges zu bieten: Neben Raclette- & Fondueabenden, Brunches und Metzgeten, kann man auch die 'Buurestube' für Veranstaltungen mieten und leckere regionale Produkte im Hofladen und Selbstbedienungswägeli ergattern!",
+          'Än Bsuech lohnt sich uf all Fäll!',
+        ],
+        image: {
+          src: '/images/sponsors/katzenruetihof-geschenkkorb.jpg',
+          alt: 'Barbara Flükiger mit dem Geschenkkorb vor dem Hofladen des Katzenrütihofs',
+        },
+        links: [
+          { label: 'katzenruetihof.ch', url: 'https://www.katzenruetihof.ch' },
+          { label: 'Instagram', url: 'https://www.instagram.com/katzenrutihof' },
+        ],
+      },
+      {
+        name: 'durgol',
+        logo: { src: '/images/sponsors/durgol.png', alt: 'Logo durgol' },
+        paragraphs: [
+          'Nach einem erfolgreichen Event mit viel angebrutzeltem Käse in fettigen Pfännli gibt es einiges zu putzen und aufräumen – umso mehr freuen wir uns über die grosszügige Unterstützung von durgol mit den tollen Reinigungsprodukten, die uns die Arbeit bestimmt erleichtern!',
+          'Hinter der Schweizer Traditionsmarke steckt eine ganz besondere Geschichte: 1951 legte Maria Düring-Keller mit einer cleveren Idee und viel Unternehmergeist den Grundstein für durgol. Was einst mit einem selbstentwickelten Entkalkungsmittel begann, ist heute eine international bekannte Marke, die für Schweizer Qualität, Zuverlässigkeit und Innovation steht. Und das Beste: die Produkte werden bis heute ausschliesslich in der Schweiz entwickelt und hergestellt!',
+          'Darum ein dickes Dankeschön für die Unterstützung und die hochwertigen Putzmittel, sie werden garantiert zum Einsatz kommen!',
+        ],
+        links: [
+          { label: 'durgol.com', url: 'https://www.durgol.com/ch_de' },
+          { label: 'Instagram', url: 'https://www.instagram.com/durgolschweiz' },
+        ],
+      },
+      {
+        name: 'La Cucina Tee & Gewürze',
+        logo: { src: '/images/sponsors/la-cucina.jpg', alt: 'Logo La Cucina' },
+        paragraphs: [
+          'Das Leben braucht die richtige Würze und das Raclette sowieso! La Cucina Tee & Gewürze bringt mit ausgewählten Tees, aromatischen Gewürzen und vielseitigen Gewürzmischungen Geschmack in euren Alltag. Entdeckt die Vielfalt der Aromen bei uns an der Europaallee in Zürich. Wir freuen uns auf euren Besuch!',
+        ],
+        links: [],
+      },
     ] as Sponsor[],
   },
   pages: {

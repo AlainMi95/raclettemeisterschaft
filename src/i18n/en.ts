@@ -406,6 +406,45 @@ const en: Dictionary = {
         },
         links: [{ label: 'Our brewpub', url: 'https://www.oeufi-bier.ch/beiz' }],
       },
+      {
+        name: 'Katzenrütihof',
+        logo: { src: '/images/sponsors/katzenruetihof.jpg', alt: 'Katzenrütihof logo' },
+        paragraphs: [
+          'A heartfelt thank you to the Flükiger family from Katzenrütihof!',
+          'For one of our podium places, Barbara put together a wonderful gift basket for us, filled with delicious products from the farm shop.',
+          'Katzenrütihof has a lot to offer: besides raclette and fondue evenings, brunches and Metzgete (traditional butchering feasts), you can also rent the ‘Buurestube’ for events and pick up delicious regional products in the farm shop and the self-service cart!',
+          'Än Bsuech lohnt sich uf all Fäll!',
+        ],
+        image: {
+          src: '/images/sponsors/katzenruetihof-geschenkkorb.jpg',
+          alt: 'Barbara Flükiger holding the gift basket in front of the Katzenrütihof farm shop',
+        },
+        links: [
+          { label: 'katzenruetihof.ch', url: 'https://www.katzenruetihof.ch' },
+          { label: 'Instagram', url: 'https://www.instagram.com/katzenrutihof' },
+        ],
+      },
+      {
+        name: 'durgol',
+        logo: { src: '/images/sponsors/durgol.png', alt: 'durgol logo' },
+        paragraphs: [
+          'After a successful event with lots of sizzled cheese in greasy Pfännli, there’s plenty of cleaning and tidying up to do – which makes us all the happier about durgol’s generous support with their great cleaning products, which will surely make the job easier!',
+          'There’s a very special story behind this traditional Swiss brand: in 1951, Maria Düring-Keller laid the foundation for durgol with a clever idea and plenty of entrepreneurial spirit. What started as a self-developed descaler is today an internationally known brand that stands for Swiss quality, reliability and innovation. And the best part: to this day, the products are developed and made exclusively in Switzerland!',
+          'So a big thank you for the support and the high-quality cleaning products – they’ll definitely be put to good use!',
+        ],
+        links: [
+          { label: 'durgol.com', url: 'https://www.durgol.com/ch_de' },
+          { label: 'Instagram', url: 'https://www.instagram.com/durgolschweiz' },
+        ],
+      },
+      {
+        name: 'La Cucina Tee & Gewürze',
+        logo: { src: '/images/sponsors/la-cucina.jpg', alt: 'La Cucina logo' },
+        paragraphs: [
+          'Life needs the right seasoning – and raclette certainly does! With selected teas, aromatic spices and versatile spice blends, La Cucina Tee & Gewürze brings flavour to your everyday life. Discover the variety of aromas at our shop on Europaallee in Zurich. We look forward to your visit!',
+        ],
+        links: [],
+      },
     ],
   },
   pages: {
